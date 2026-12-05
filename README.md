@@ -47,3 +47,4 @@ F1 Score
 **Datasets used:**\
 https://huggingface.co/datasets/dell-research-harvard/newswire -- Used Only year 1929 during testing\
 https://huggingface.co/datasets/dell-research-harvard/AmericanStories -- Used only year 1942 during testing\
+https://huggingface.co/datasets/niflhogg/News_Topic_Classification/tree/main -- All datasets and models created during experimentation.
