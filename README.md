@@ -17,8 +17,8 @@ Comparison: Compare the results obtained from the two historical datasets.
 The repository contains the following main components:\
 auto_label_dataset.py – Generates topic labels for the dataset. This is set to pick from 10000 random articles in the dataset.\
 create_topic_datasets.py – Creates topic-specific training, validation, and testing datasets.\
-train_topics.py – Trains the classification models. Code is based on the original code from the Newswire paper: https://github.com/dell-research-harvard/newswire
-\eval_models.py – Evaluates trained classification models. This is also based on the original code in the Newswire paper.\
+train_topics.py – Trains the classification models. Code is based on the original code from the Newswire paper: https://github.com/dell-research-harvard/newswire \
+eval_models.py – Evaluates trained classification models. This is also based on the original code in the Newswire paper.\
 Predict_topics.py – Applies trained models to other datasets. It is currently programmed to test using the faro_1942_filtered dataset.
 
 **Required Python packages:**\
